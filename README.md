@@ -20,7 +20,7 @@ Node.js, Express, vanilla JavaScript, HTML.
 ## Run locally
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/live-meeting-dashboard-sse.git
+git clone https://github.com/ap23hp/live-meeting-dashboard-sse.git
 cd live-meeting-dashboard-sse
 npm install
 npm run dev
